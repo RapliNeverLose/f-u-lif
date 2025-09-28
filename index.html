@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kotak Surat Motivasi</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f8ff;
+    }
+
+    .mailbox {
+      width: 250px;
+      height: 150px;
+      background-color: #ffebcd;
+      border: 3px solid #deb887;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      text-align: center;
+      padding: 20px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    .mailbox:hover {
+      transform: scale(1.05);
+    }
+
+    #message {
+      display: none;
+      margin-top: 20px;
+      text-align: center;
+      font-size: 18px;
+      color: #333;
+    }
+
+    #photo {
+      display: none;
+      margin-top: 20px;
+      border-radius: 10px;
+      max-width: 200px;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <div class="mailbox" onclick="openMailbox()">
+      Pencetttt yaaaa alifaaaaaa!!
+    </div>
+
+    <img id="photo" src="https://uploads.onecompiler.io/436r9tc46/43y3y6cuk/WhatsApp%20Image%202025-09-29%20at%2002.30.27_16193cbe.jpg" alt="manusia cantik">
+    
+
+    <div id="message">
+      halooo lifyy pftt, semangat ya kuliahnyaaa sayanggg hehe ❤️, JANGAN LUPA SAMA MAKAN MAU SESIBUK APAPUN ITU!!😡
+    </div>
+  </div>
+
+  <script>
+    function openMailbox() {
+      const photo = document.getElementById('photo');
+      const message = document.getElementById('message');
+
+      // tampilkan foto terlebih dahulu
+      photo.style.display = 'block';
+
+      // tunggu 1 detik baru tampilkan pesan motivasi
+      setTimeout(() => {
+        message.style.display = 'block';
+      }, 1000);
+    }
+  </script>
+</body>
+</html>
